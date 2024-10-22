@@ -1,1 +1,0 @@
-https://starwars-visualguide.com/assets/img/planets/6.jpg
